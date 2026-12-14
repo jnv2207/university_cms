@@ -18,10 +18,7 @@
 
 > A comprehensive relational SQL database designed to manage university students, courses, instructors, academic departments, and student enrollments—demonstrating end-to-end database design, realistic seed data, and 16 progressive SQL queries.
 
-[https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white]
-[https://img.shields.io/badge/Language-SQL-orange?style=for-the-badge]
-[https://img.shields.io/badge/Project-Final%20Exam-success?style=for-the-badge]
-[https://img.shields.io/badge/Tool-MySQL%20Workbench-blue?style=for-the-badge]
+
 
 ---
 
@@ -158,12 +155,10 @@ The `UniversityCMS` database is built around **five interconnected tables** enfo
 3. Click the **Execute (⚡)** icon to create the `UniversityCMS` database, build all five tables, and insert the sample records.
 4. Highlight and run any individual query (`Ctrl + Shift + Enter`) to view its result set.
 
-### Using MySQL Command Line
-```bash
 
 ### GIVE STARS ✨✨✨
 
 <img width="480" height="480" alt="StarSmileGIFbyHereStudio" src="https://github.com/user-attachments/assets/eba99d12-2c99-4c35-8012-2374099e5600" />
 
-mysql -u your_username -p < university_cms.sql
+
 
